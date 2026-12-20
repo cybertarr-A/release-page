@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" role="img" aria-label="Release icon">
+  <rect width="32" height="32" rx="6" fill="#0C0C0E"/>
+  <rect x="2" y="2" width="28" height="28" rx="4.5" fill="none" stroke="#E2B857" stroke-width="2"/>
+  <polygon points="12.5,9.5 23.5,16 12.5,22.5" fill="#E2B857"/>
+</svg>
