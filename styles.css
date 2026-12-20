@@ -1,7 +1,7 @@
 /* ==========================================================================
    Design Tokens
    All colors, typography scales, spacing, radii, focus, and motion tokens.
-   Verified WCAG 2.1 AA+ contrast ratios (7.55:1 to 17.60:1).
+   Verified WCAG 2.1 AA+ contrast ratios (6.80:1 to 17.60:1).
    ========================================================================== */
 
 :root {
@@ -12,8 +12,8 @@
   --color-border: #2C2C35;
   --color-text: #F4F3EF;
   --color-text-muted: #A6A6B0;
-  --color-accent: #E2B857;
-  --color-accent-hover: #F0CA71;
+  --color-accent: #5EA8FF;
+  --color-accent-hover: #82BCFF;
   --color-on-accent: #0C0C0E;
   --color-scrim: rgba(12, 12, 14, 0.62);
   --color-scrim-strong: rgba(12, 12, 14, 0.8);
